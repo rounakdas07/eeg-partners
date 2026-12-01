@@ -1,0 +1,585 @@
+{
+  "pulled": 3135,
+  "epilepsy_query_records": 3113,
+  "sponsor_eeg_query_records": 22,
+  "duplicate_records_between_queries": 14,
+  "duplicate_records_within_queries": 0,
+  "unique_records": 3121,
+  "base_dropped": {
+    "lead sponsor not classified INDUSTRY": 1124,
+    "not interventional": 917,
+    "no explicit epilepsy/seizure condition": 392,
+    "no drug or biological intervention": 81
+  },
+  "base_kept": 599,
+  "recruiting_branch_dropped": {
+    "not recruiting": 567,
+    "registry update outside last 12 months": 5
+  },
+  "recruiting_branch_kept": 27,
+  "recruiting_sponsors_screened": 17,
+  "eeg_branch_dropped": {
+    "not completed": 6,
+    "actual completion outside five-year window": 10
+  },
+  "eeg_branch_kept": 6,
+  "paired_sponsors": 4,
+  "final_studies_kept": 11,
+  "final_completed_eeg": 6,
+  "final_recruiting": 5,
+  "recruiting_studies_without_qualifying_eeg_history": 22,
+  "random_sample_seed": 20261201,
+  "random_kept_sample": [
+    {
+      "nct_id": "NCT05049343",
+      "title": "Study of SAGE-904 Using a Ketamine Challenge to Evaluate Electrophysiology, Safety, Tolerability, and Pharmacokinetics in Healthy Participants",
+      "sponsor": "Supernus Pharmaceuticals, Inc.",
+      "sponsor_key": "supernuspharmaceuticalsinc",
+      "role": "completed_eeg",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": true,
+      "completion_date": "2021-12-03",
+      "completion_type": "ACTUAL",
+      "last_update": "2025-09-17",
+      "status_verified": "2025-09",
+      "phase": "PHASE1",
+      "enrolment": 22,
+      "enrolment_type": "ACTUAL",
+      "conditions": [
+        "Healthy Volunteer"
+      ],
+      "interventions": [
+        "Ketamine",
+        "Placebo",
+        "SAGE-904"
+      ],
+      "minimum_age": "21 Years",
+      "maximum_age": "55 Years",
+      "age_groups": [
+        "ADULT"
+      ],
+      "eeg_outcomes": [
+        {
+          "type": "primary",
+          "measure": "Change in Electrophysiological Parameter: Auditory Steady-state Response (ASSR) Power Before and After Ketamine Infusion in Participants Receiving SAGE-904 vs Participants Receiving Placebo",
+          "description": "ASSR is used to assess the integrity of sensory pathways including cortical processing. ASSR will be measured at midline central electrode (Cz) of electroencephalogram (EEG) to assess the response in hertz (Hz). In ASSR, streams of \"click\" stimuli will be presented at a rate of 40 Hz while the participant will be instructed to fix their gaze on a white cross displayed on a computer monitor.",
+          "time_frame": "Pre-dose and post-dose on Days 1 and 11"
+        }
+      ],
+      "countries": [
+        "United States"
+      ],
+      "recruiting_countries": [],
+      "recruiting_sites": 0,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT05049343",
+      "sponsor_rank": 4,
+      "sponsor_score": 3
+    },
+    {
+      "nct_id": "NCT05077904",
+      "title": "A Study to Test the Efficacy and Safety of Staccato Alprazolam in Study Participants 12 Years of Age and Older With Stereotypical Prolonged Seizures",
+      "sponsor": "UCB Biopharma SRL",
+      "sponsor_key": "ucbbiopharmasrl",
+      "role": "recruiting",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2027-03-29",
+      "completion_type": "ESTIMATED",
+      "last_update": "2026-11-20",
+      "status_verified": "2026-11",
+      "phase": "PHASE3",
+      "enrolment": 350,
+      "enrolment_type": "ESTIMATED",
+      "conditions": [
+        "Stereotypical Prolonged Seizures"
+      ],
+      "interventions": [
+        "Staccato alprazolam"
+      ],
+      "minimum_age": "12 Years",
+      "maximum_age": "Not reported",
+      "age_groups": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "eeg_outcomes": [],
+      "countries": [
+        "Australia",
+        "Bulgaria",
+        "China",
+        "Czechia",
+        "France",
+        "Germany",
+        "Hungary",
+        "Italy",
+        "Japan",
+        "Poland",
+        "Spain",
+        "United Kingdom",
+        "United States"
+      ],
+      "recruiting_countries": [
+        "Australia",
+        "Bulgaria",
+        "China",
+        "Czechia",
+        "France",
+        "Germany",
+        "Hungary",
+        "Italy",
+        "Japan",
+        "Poland",
+        "Spain",
+        "United Kingdom",
+        "United States"
+      ],
+      "recruiting_sites": 125,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT05077904",
+      "sponsor_rank": 1,
+      "sponsor_score": 6
+    },
+    {
+      "nct_id": "NCT07531745",
+      "title": "ASCEND: Safety and Tolerability of ION337 for the Treatment of Dravet Syndrome",
+      "sponsor": "Ionis Pharmaceuticals, Inc.",
+      "sponsor_key": "ionispharmaceuticalsinc",
+      "role": "recruiting",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2030-12",
+      "completion_type": "ESTIMATED",
+      "last_update": "2026-11-02",
+      "status_verified": "2026-10",
+      "phase": "PHASE1 / PHASE2",
+      "enrolment": 32,
+      "enrolment_type": "ESTIMATED",
+      "conditions": [
+        "Dravet Syndrome"
+      ],
+      "interventions": [
+        "ION337"
+      ],
+      "minimum_age": "2 Years",
+      "maximum_age": "12 Years",
+      "age_groups": [
+        "CHILD"
+      ],
+      "eeg_outcomes": [],
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "recruiting_countries": [
+        "Canada",
+        "United States"
+      ],
+      "recruiting_sites": 7,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT07531745",
+      "sponsor_rank": 3,
+      "sponsor_score": 3
+    },
+    {
+      "nct_id": "NCT07020988",
+      "title": "A Study to Assess the Time to Onset of Action of Staccato Alprazolam Versus Midazolam and Diazepam in Healthy Participants",
+      "sponsor": "UCB Biopharma SRL",
+      "sponsor_key": "ucbbiopharmasrl",
+      "role": "completed_eeg",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": true,
+      "completion_date": "2026-01-21",
+      "completion_type": "ACTUAL",
+      "last_update": "2026-02-20",
+      "status_verified": "2026-02",
+      "phase": "PHASE1",
+      "enrolment": 55,
+      "enrolment_type": "ACTUAL",
+      "conditions": [
+        "Healthy Participants"
+      ],
+      "interventions": [
+        "Diazepam",
+        "Midazolam",
+        "Staccato Alprazolam"
+      ],
+      "minimum_age": "20 Years",
+      "maximum_age": "55 Years",
+      "age_groups": [
+        "ADULT"
+      ],
+      "eeg_outcomes": [
+        {
+          "type": "primary",
+          "measure": "Time to reach a z-score of absolute power >2 and maintained for at least 60 seconds in the combined spindle and \u03b21 frequency bands within the first 60 minutes of study intervention administration of Staccato alprazolam in Group 1",
+          "description": "Time to reach a z-score of absolute power \\>2 is derived from the z-scores over time for the combined spindle and \u03b21 frequency bands. The z-scores are calculated using an algorithm applied to the quantitative electroencephalogram (qEEG) data recorded for each study participant.",
+          "time_frame": "Within the first 60 minutes of the study intervention administration on Day 1 of the Intervention Period in Group 1"
+        },
+        {
+          "type": "primary",
+          "measure": "Time to reach a z-score of absolute power >2 and maintained for at least 60 seconds in the combined spindle and \u03b21 frequency bands within the first 60 minutes of study intervention administration of iv midazolam in Group 1",
+          "description": "Time to reach a z-score of absolute power \\>2 is derived from the z-scores over time for the combined spindle and \u03b21 frequency bands. The z-scores are calculated using an algorithm applied to the quantitative electroencephalogram (qEEG) data recorded for each study participant.",
+          "time_frame": "Within the first 60 minutes of the study intervention administration on Day 1 of the Intervention Period in Group 1"
+        },
+        {
+          "type": "secondary",
+          "measure": "Time to reach a z-score of absolute power >2 and maintained for at least 60 seconds in the combined spindle and \u03b21 frequency bands within the first 60 Minutes of study intervention administration of Staccato alprazolam in Group 2",
+          "description": "Time to reach a z-score of absolute power \\>2 is derived from the z-scores over time for the combined spindle and \u03b21 frequency bands. The z-scores are calculated using an algorithm applied to the qEEG data recorded for each study participant.",
+          "time_frame": "Within the first 60 minutes of the study intervention administration on Day 1 of the Intervention Period in Group 2"
+        },
+        {
+          "type": "secondary",
+          "measure": "Time to reach a z-score of absolute power >2 and maintained for at least 60 seconds in the combined spindle and \u03b21 frequency bands within the first 60 Minutes of study intervention administration of nasal diazepam in Group 2",
+          "description": "Time to reach a z-score of absolute power \\>2 is derived from the z-scores over time for the combined spindle and \u03b21 frequency bands. The z-scores are calculated using an algorithm applied to the qEEG data recorded for each study participant.",
+          "time_frame": "Within the first 60 minutes of the study intervention administration on Day 1 of the Intervention Period in Group 2"
+        }
+      ],
+      "countries": [
+        "United States"
+      ],
+      "recruiting_countries": [],
+      "recruiting_sites": 0,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT07020988",
+      "sponsor_rank": 1,
+      "sponsor_score": 6
+    },
+    {
+      "nct_id": "NCT04666610",
+      "title": "A Study to Evaluate the Efficacy, Safety, and Tolerability of Brivaracetam as Monotherapy in Patients 2 to 25 Years of Age With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
+      "sponsor": "UCB Biopharma SRL",
+      "sponsor_key": "ucbbiopharmasrl",
+      "role": "completed_eeg",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2026-07-07",
+      "completion_type": "ACTUAL",
+      "last_update": "2026-10-30",
+      "status_verified": "2026-10",
+      "phase": "PHASE3",
+      "enrolment": 154,
+      "enrolment_type": "ACTUAL",
+      "conditions": [
+        "Childhood Absence Epilepsy",
+        "Juvenile Absence Epilepsy"
+      ],
+      "interventions": [
+        "Brivaracetam"
+      ],
+      "minimum_age": "2 Years",
+      "maximum_age": "25 Years",
+      "age_groups": [
+        "CHILD",
+        "ADULT"
+      ],
+      "eeg_outcomes": [
+        {
+          "type": "primary",
+          "measure": "Percentage of participants who met the criteria for absence seizure freedom within 4 days prior to or during the 24-hour ambulatory electroencephalogram (EEG) at Day 14",
+          "description": "A 24-hour ambulatory electroencephalogram (EEG) will be performed at day 14. The awake hours from the EEG will be analyzed for absence seizures. Every 24-hour EEG will include hyperventilation as a standard provocation test at the beginning of the EEG. Patient will be regarded as not meeting the criteria for absence seizure freedom if they received benzodiazepine in the 4 days prior to the EEG or during the EEG.",
+          "time_frame": "Day 14"
+        },
+        {
+          "type": "secondary",
+          "measure": "Percentage of participants who met the criteria for absence seizure freedom during the randomized withdrawal (RDW) period as determined by electroencephalogram (EEG)",
+          "description": "Study participants (or their care givers) who believe they are experiencing a recurrence of absence seizures will contact the clinical site for a 1-hour EEG (with hyperventilation (HV)). If no absence seizure is observed during this 1hr EEG (locally read), the study participant will receive a 24-hour ambulatory EEG. If an absence seizure is observed during either EEG, the study participant will be considered as not Absence seizure free and leave the study. If no absence seizures are determined by 1/24hr ambulatory EEG the participant will conduct a 24-hour EEG at week 17. Patient will be regarded as not meeting the criteria for absence seizure freedom if they received benzodiazepine in the 4 days prior to the EEG or during the EEG. The awake hours from the EEG will be analyzed for absence seizures. Every 24-hour EEG will include HV as a standard provocation test at the beginning of the EEG.",
+          "time_frame": "From Week 13 to Week 17"
+        },
+        {
+          "type": "secondary",
+          "measure": "Percent change from Baseline to Day 14 in number of absence seizures on 24-hour ambulatory electroencephalogram (EEG)",
+          "description": "A 24-hour ambulatory electroencephalogram (EEG) will be performed at baseline and day 14. The awake hours from the EEG will be analyzed for absence seizures. Every 24-hour EEG will include hyperventilation as a standard provocation test at the beginning of the EEG. This endpoint is the difference between the number of seizures at baseline and Day 14.",
+          "time_frame": "From Baseline to Day 14"
+        },
+        {
+          "type": "secondary",
+          "measure": "Percentage of participants who met the criteria for absence seizure freedom based on diary during the 4 days prior to the visit at Day 14",
+          "description": "During the study subjects will keep a diary to record daily seizure activity from Visit 1 until end of the randomized withdrawal (RDW) Period. Each seizure type experienced will be recorded. The last 4 study days prior to Day 14 EEG are used for this endpoint. Patient will be regarded as not meeting the criteria for absence seizure freedom if they received benzodiazepine in the 4 days prior to the EEG or during the EEG.",
+          "time_frame": "Day 14"
+        },
+        {
+          "type": "secondary",
+          "measure": "Percentage of participants who met the criteria for absence seizure freedom on 24-hour ambulatory electroencephalogram (EEG) at Week 12",
+          "description": "A 24-hour ambulatory electroencephalogram (EEG) will be performed at day 14. The awake hours from the EEG will be analyzed for absence seizures. Every 24-hour EEG will include hyperventilation as a standard provocation test at the beginning of the EEG. Patient will be regarded as not meeting the criteria for absence seizure freedom if they received benzodiazepine in the 4 days prior to the EEG or during the EEG.",
+          "time_frame": "Week 12"
+        },
+        {
+          "type": "secondary",
+          "measure": "Percentage of participants who met the criteria for absence seizure freedom based on diary during the 4 days prior to the visit at Week 12",
+          "description": "During the study subjects will keep a diary to record daily seizure activity from Visit 1 until end of the randomized withdrawal (RDW) Period. Each seizure type experienced will be recorded. The last 4 study days prior to Week 12 EEG are used for this endpoint. Patient will be regarded as not meeting the criteria for absence seizure freedom if they received benzodiazepine in the 4 days prior to the EEG or during the EEG.",
+          "time_frame": "Week 12"
+        }
+      ],
+      "countries": [
+        "Georgia",
+        "Italy",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Ukraine",
+        "United States"
+      ],
+      "recruiting_countries": [],
+      "recruiting_sites": 0,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT04666610",
+      "sponsor_rank": 1,
+      "sponsor_score": 6
+    },
+    {
+      "nct_id": "NCT05518578",
+      "title": "Safety and Tolerability Study of SPN-817 in Adult Patients With Treatment Resistant Epilepsy",
+      "sponsor": "Supernus Pharmaceuticals, Inc.",
+      "sponsor_key": "supernuspharmaceuticalsinc",
+      "role": "recruiting",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2027-12-31",
+      "completion_type": "ESTIMATED",
+      "last_update": "2026-04-21",
+      "status_verified": "2026-04",
+      "phase": "PHASE2",
+      "enrolment": 60,
+      "enrolment_type": "ESTIMATED",
+      "conditions": [
+        "Epilepsy",
+        "Seizures, Epileptic"
+      ],
+      "interventions": [
+        "SPN-817"
+      ],
+      "minimum_age": "18 Years",
+      "maximum_age": "70 Years",
+      "age_groups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "eeg_outcomes": [],
+      "countries": [
+        "Australia",
+        "United States"
+      ],
+      "recruiting_countries": [
+        "Australia",
+        "United States"
+      ],
+      "recruiting_sites": 8,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT05518578",
+      "sponsor_rank": 4,
+      "sponsor_score": 3
+    },
+    {
+      "nct_id": "NCT03876522",
+      "title": "Natural History and Functional Status Study of Patients With Lafora Disease",
+      "sponsor": "Ionis Pharmaceuticals, Inc.",
+      "sponsor_key": "ionispharmaceuticalsinc",
+      "role": "completed_eeg",
+      "status": "COMPLETED",
+      "study_type": "OBSERVATIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2022-04-01",
+      "completion_type": "ACTUAL",
+      "last_update": "2022-09-28",
+      "status_verified": "2022-09",
+      "phase": "Not reported",
+      "enrolment": 33,
+      "enrolment_type": "ACTUAL",
+      "conditions": [
+        "Lafora Disease"
+      ],
+      "interventions": [],
+      "minimum_age": "5 Years",
+      "maximum_age": "Not reported",
+      "age_groups": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "eeg_outcomes": [
+        {
+          "type": "primary",
+          "measure": "Seizure duration, as measured by awake video EEG",
+          "description": "EEG measured by background activity awake presence of slow waves",
+          "time_frame": "24 Months"
+        },
+        {
+          "type": "primary",
+          "measure": "Seizure duration, as measured by sleep video EEG",
+          "description": "EEG measured by background activity sleep presence of vertex waves",
+          "time_frame": "24 Months"
+        }
+      ],
+      "countries": [
+        "Italy",
+        "Spain",
+        "United States"
+      ],
+      "recruiting_countries": [],
+      "recruiting_sites": 0,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT03876522",
+      "sponsor_rank": 3,
+      "sponsor_score": 3
+    },
+    {
+      "nct_id": "NCT05109234",
+      "title": "A Study to Test the Long-term Safety, Tolerability and Efficacy of Brivaracetam in Study Participants 2 to 26 Years of Age With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
+      "sponsor": "UCB Biopharma SRL",
+      "sponsor_key": "ucbbiopharmasrl",
+      "role": "completed_eeg",
+      "status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2025-03-18",
+      "completion_type": "ACTUAL",
+      "last_update": "2025-10-22",
+      "status_verified": "2025-10",
+      "phase": "PHASE3",
+      "enrolment": 84,
+      "enrolment_type": "ACTUAL",
+      "conditions": [
+        "Childhood Absence Epilepsy",
+        "Juvenile Absence Epilepsy"
+      ],
+      "interventions": [
+        "Brivaracetam Film-coated tablet",
+        "Brivaracetam oral solution"
+      ],
+      "minimum_age": "2 Years",
+      "maximum_age": "26 Years",
+      "age_groups": [
+        "CHILD",
+        "ADULT"
+      ],
+      "eeg_outcomes": [
+        {
+          "type": "secondary",
+          "measure": "Percentage of Participants With Absence Seizure Freedom Within 4 Days Prior to or During the 1-hour Electroencephalogram (EEG)",
+          "description": "A 1-hour EEG was performed. The awake hours from the EEG was analyzed for absence seizures. Every 1-hour EEG included hyperventilation as a standard provocation test at the beginning of the EEG. Participant was regarded as not meeting the criteria for absence seizure freedom if they received any permitted antiepileptic drugs including benzodiazepine in the 4 days prior to the EEG or during the EEG. Participants who continue in the study beyond 2 years have their data truncated at Year 2 Month 24 yearly evaluation visit (YEV).",
+          "time_frame": "Full Evaluation Visit (6 months), Yearly Evaluation Visit (12 months), Full Evaluation Visit (18 months), Yearly Evaluation Visit (24 months)"
+        }
+      ],
+      "countries": [
+        "Georgia",
+        "Italy",
+        "Romania",
+        "Slovakia",
+        "Ukraine",
+        "United States"
+      ],
+      "recruiting_countries": [],
+      "recruiting_sites": 0,
+      "results_posted": true,
+      "url": "https://clinicaltrials.gov/study/NCT05109234",
+      "sponsor_rank": 1,
+      "sponsor_score": 6
+    },
+    {
+      "nct_id": "NCT06798896",
+      "title": "RENAISSANCE 2: SPN-817 Phase 2, Double-Blind, Placebo-Controlled Study in Adults With Focal Onset Seizures",
+      "sponsor": "Supernus Pharmaceuticals, Inc.",
+      "sponsor_key": "supernuspharmaceuticalsinc",
+      "role": "recruiting",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2027-08",
+      "completion_type": "ESTIMATED",
+      "last_update": "2026-10-01",
+      "status_verified": "2026-09",
+      "phase": "PHASE2",
+      "enrolment": 216,
+      "enrolment_type": "ESTIMATED",
+      "conditions": [
+        "Focal Onset Seizures"
+      ],
+      "interventions": [
+        "Placebo",
+        "SPN-817"
+      ],
+      "minimum_age": "18 Years",
+      "maximum_age": "70 Years",
+      "age_groups": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "eeg_outcomes": [],
+      "countries": [
+        "Australia",
+        "Bulgaria",
+        "Hungary",
+        "Poland",
+        "United States"
+      ],
+      "recruiting_countries": [
+        "Australia",
+        "Bulgaria",
+        "Hungary",
+        "Poland",
+        "United States"
+      ],
+      "recruiting_sites": 60,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT06798896",
+      "sponsor_rank": 4,
+      "sponsor_score": 3
+    },
+    {
+      "nct_id": "NCT07019922",
+      "title": "A Clinical Trial of Elsunersen in Pediatric SCN2A-DEE to Assess Efficacy and Safety",
+      "sponsor": "Praxis Precision Medicines",
+      "sponsor_key": "praxisprecisionmedicines",
+      "role": "recruiting",
+      "status": "RECRUITING",
+      "study_type": "INTERVENTIONAL",
+      "healthy_volunteers": false,
+      "completion_date": "2028-12",
+      "completion_type": "ESTIMATED",
+      "last_update": "2026-08-03",
+      "status_verified": "2026-07",
+      "phase": "PHASE3",
+      "enrolment": 40,
+      "enrolment_type": "ESTIMATED",
+      "conditions": [
+        "Epileptic Encephalopathy",
+        "SCN2A Encephalopathy"
+      ],
+      "interventions": [
+        "0.5mg elsunersen",
+        "1mg elsunersen"
+      ],
+      "minimum_age": "1 Day",
+      "maximum_age": "18 Years",
+      "age_groups": [
+        "CHILD",
+        "ADULT"
+      ],
+      "eeg_outcomes": [],
+      "countries": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "United States"
+      ],
+      "recruiting_countries": [
+        "Germany",
+        "Italy",
+        "United States"
+      ],
+      "recruiting_sites": 8,
+      "results_posted": false,
+      "url": "https://clinicaltrials.gov/study/NCT07019922",
+      "sponsor_rank": 2,
+      "sponsor_score": 3
+    }
+  ]
+}

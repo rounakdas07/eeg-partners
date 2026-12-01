@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T18:24:17.437512+00:00",
+  "source": "https://clinicaltrials.gov/api/v2/studies",
+  "query": "epilepsy OR epileptic OR seizures OR seizure",
+  "reported_total_first_page": 3113,
+  "downloaded_records": 3113,
+  "pages": [
+    {
+      "file": "page-001.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=epilepsy+OR+epileptic+OR+seizures+OR+seizure&format=json&pageSize=1000&countTotal=true",
+      "records": 1000,
+      "sha256_uncompressed": "bc56d59541712d8e6c179774ad96810961050babdbc4d74fc5221fb1c9f31a94"
+    },
+    {
+      "file": "page-002.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=epilepsy+OR+epileptic+OR+seizures+OR+seizure&format=json&pageSize=1000&countTotal=true&pageToken=ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxuZvel2_cTkA",
+      "records": 1000,
+      "sha256_uncompressed": "a0dc89cdb95cbee794c089c4fa50f63461d66691174a5b67eb77b43c21edcf1f"
+    },
+    {
+      "file": "page-003.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=epilepsy+OR+epileptic+OR+seizures+OR+seizure&format=json&pageSize=1000&countTotal=true&pageToken=ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxtY_mt2PQekA",
+      "records": 1000,
+      "sha256_uncompressed": "25c036a95f0afb5cf7410c6bad0fa1b5eed7b7cd11e092e4057247075d6e48d4"
+    },
+    {
+      "file": "page-004.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=epilepsy+OR+epileptic+OR+seizures+OR+seizure&format=json&pageSize=1000&countTotal=true&pageToken=ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxrZfWg2v0dkA",
+      "records": 113,
+      "sha256_uncompressed": "f9f5e75c4c73746defd5681f6b5c62e2d9353035b26f605ccf3e915044aea666"
+    }
+  ]
+}

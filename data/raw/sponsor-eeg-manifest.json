@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-01",
+  "retrieved_at_utc": "2026-12-01T18:29:13.246560+00:00",
+  "query": "AREA[LeadSponsorName](\"Actio Biosciences, Inc.\" OR \"Aeovian Pharmaceuticals, Inc.\" OR \"Encoded Therapeutics\" OR \"Epygenix\" OR \"Ionis Pharmaceuticals, Inc.\" OR \"Jazz Pharmaceuticals\" OR \"Neurona Therapeutics\" OR \"Ono Pharmaceutical Co., Ltd.\" OR \"Praxis Precision Medicines\" OR \"Rapport Therapeutics Inc.\" OR \"SK Life Science, Inc.\" OR \"Shanghai UniXell Biotechnology Co., Ltd\" OR \"Shanghai Zhimeng Biopharma, Inc.\" OR \"Suninflam Inc\" OR \"Supernus Pharmaceuticals, Inc.\" OR \"UCB Biopharma SRL\" OR \"Xenon Pharmaceuticals Inc.\") AND (EEG OR electroencephalography OR electroencephalogram OR electroencephalographic OR photoparoxysmal)",
+  "sponsors_from_recruiting_screen": [
+    "Actio Biosciences, Inc.",
+    "Aeovian Pharmaceuticals, Inc.",
+    "Encoded Therapeutics",
+    "Epygenix",
+    "Ionis Pharmaceuticals, Inc.",
+    "Jazz Pharmaceuticals",
+    "Neurona Therapeutics",
+    "Ono Pharmaceutical Co., Ltd.",
+    "Praxis Precision Medicines",
+    "Rapport Therapeutics Inc.",
+    "SK Life Science, Inc.",
+    "Shanghai UniXell Biotechnology Co., Ltd",
+    "Shanghai Zhimeng Biopharma, Inc.",
+    "Suninflam Inc",
+    "Supernus Pharmaceuticals, Inc.",
+    "UCB Biopharma SRL",
+    "Xenon Pharmaceuticals Inc."
+  ],
+  "reported_total": 22,
+  "pages": [
+    {
+      "file": "sponsor-eeg-001.json.gz",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLeadSponsorName%5D%28%22Actio+Biosciences%2C+Inc.%22+OR+%22Aeovian+Pharmaceuticals%2C+Inc.%22+OR+%22Encoded+Therapeutics%22+OR+%22Epygenix%22+OR+%22Ionis+Pharmaceuticals%2C+Inc.%22+OR+%22Jazz+Pharmaceuticals%22+OR+%22Neurona+Therapeutics%22+OR+%22Ono+Pharmaceutical+Co.%2C+Ltd.%22+OR+%22Praxis+Precision+Medicines%22+OR+%22Rapport+Therapeutics+Inc.%22+OR+%22SK+Life+Science%2C+Inc.%22+OR+%22Shanghai+UniXell+Biotechnology+Co.%2C+Ltd%22+OR+%22Shanghai+Zhimeng+Biopharma%2C+Inc.%22+OR+%22Suninflam+Inc%22+OR+%22Supernus+Pharmaceuticals%2C+Inc.%22+OR+%22UCB+Biopharma+SRL%22+OR+%22Xenon+Pharmaceuticals+Inc.%22%29+AND+%28EEG+OR+electroencephalography+OR+electroencephalogram+OR+electroencephalographic+OR+photoparoxysmal%29&pageSize=1000&format=json&countTotal=true",
+      "records": 22,
+      "sha256_uncompressed": "44f0451580eb95f779af483d2be3a01924662f416cef491c9ac32b8712d2b9aa"
+    }
+  ]
+}
